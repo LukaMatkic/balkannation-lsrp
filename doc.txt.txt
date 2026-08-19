@@ -1,0 +1,1115 @@
+Balkan SA:MP
+SA-MP server oglasi, najnovije informacije o serverima & rasprava o serverima => SA-MP
+server oglasi => Arhiva => Temu započeo: BalkaNation Mart 20, 2014, 10:19:47 pre podne
+Naslov: BalkanNation: Contry RolePlay v1.0 BETA [OTVORENO !]
+Poruka od: BalkaNation Mart 20, 2014, 10:19:47 pre podne
+(http://i1.ytimg.com/vi/tqZInZgDifs/maxresdefault.jpg) (http://i1.ytimg.com
+/vi/hDYw9_1Zg-I/maxresdefault.jpg) (http://www.zaslike.com/files
+/sjssl5ungsdndhbmfdue.png) (http://www.zaslike.com/files/a5jshmkgxgp0diwst9oa.png)
+BalkanNation
+Contry RolePlay
+[RPG/DM]
+[v1.0 BETA aka Alhambra]
+[178.33.216.96:7782]
+[30.3.2014]
+(http://www.zaslike.com/files/gc1jlajmn45io9guga4w.png) (http://i1.ytimg.com
+/vi/6PL1sAYHWXw/0.jpg) (http://www.zaslike.com/files/mzka76seinl6iqbz4vd.png)
+(http://www.zaslike.com/files/c9bwnilh84s5qimu8d.png)
+Neke sam stvari uklonio iz opisa zbog limita od 50.000 znakova stoga pogledajte
+pravi opis:
+http://goo.gl/IPWFC9
+Index
+1. Uvod
+1.1 - Osnovni podatci
+1.2 - Par rijeci kreatora o serveru
+1.3 - Uvod u vrstu i glavne karakteristike servera
+1.4 - Plan rada servera
+1.5 - GamePlay vs. RolePlay
+1.6 - Radnja igre
+1.7 - Verzija servera te daljnje verzije
+2. Pocetak igre
+2.1 - Pravila
+2.2 - Intro
+2.3 - Menu
+2.4 - Kako najbolje zapoceti igru
+2.5 - Kako se zaposliti
+2.6 - Mafije i organizacije (ukratko)
+3. Poslovi
+3.1 - Postar
+3.2 - Smetlar
+Odštampaj stranicu - BalkanNation: Contry RolePlay v1.0 BETA [OT... https://balkan-samp.com/forum/index.php?action=printpage;topic=86789.0
+1 od 27 21.6.2021. 18:413.3 - Mehanicar
+3.4 - Farmer
+3.5 - Doktor
+3.6 - Autoprijevoznik
+3.7 - Vozac kamiona
+3.8 - Novinar
+3.9 - Mrtvozornik
+3.10 - Dostavljac pica
+3.11 - Tiskar
+4. Ilegalni poslovi
+4.1 - Hitman
+4.2 - Kradljivac auta
+4.3 - Ulicni trkac
+4.4 - Pljackas
+4.5 - Diler
+5. Mafije i organizacije
+5.1 - Policija
+5.2 - Seville Families
+5.3 - Los Aztecas
+5.4 - Vagos
+5.5 - Rifa
+5.6 - Kazne i prekrsaji
+5.7 - Zatvor
+5.8 - Dojave zlocina i razina povjerenja
+5.9 - Mafija gangzone i ratovi za teritorije
+5.10 - Safehouse za mafiju
+5.11 - Mafija grafiti
+6. Honorarni poslovi
+Uklonjeno zbog limita znakova
+7. Systemi
+7.1 - Bankovni system
+7.2 - System goriva
+7.3 - System vlasnistva vozila
+7.4 - GPS System
+7.5 - Popups
+7.6 - Activity system
+7.7 - Dovodenje igraca system
+7.8 - Lotto system
+7.9 - Ban system
+7.10 - Statistika system
+7.12 - VokiToki system
+[1]
+Uvod
+1.1
+Osnovni podatci:
+Datum otvorenja BETA testiranja: 16.3.2014.
+Odštampaj stranicu - BalkanNation: Contry RolePlay v1.0 BETA [OT... https://balkan-samp.com/forum/index.php?action=printpage;topic=86789.0
+2 od 27 21.6.2021. 18:41Datum otvorenja: 30.3.2014.
+Naziv: BalkanNation Contry RolePlay
+Vrsta moda: RolePlay
+Ostale vrste moda: DM, Race, Deathmatch
+Skripter: Luka_Horvat
+Zajednica: BalkanNation
+Linije: ~20000
+PoÄetak skriptanja: ~ 1.4.2013. (s prekidima)
+Mod: Mod naskriptan od 0
+Slotovi: 100
+Radnja: LS Country
+IP: 178.33.216.96:7782
+(http://i1.ytimg.com/vi/hDYw9_1Zg-I/maxresdefault.jpg) (http://i1.ytimg.com
+/vi/6PL1sAYHWXw/0.jpg) (http://www.zaslike.com/files/c9bwnilh84s5qimu8d.png)
+1.2
+Par rijeci kreatora o serveru
+Zelio bi pozdraviti sve sampere sa Balkana i Å¡ire, evo u par kratkih recenica
+predstaviti cu Vam novi server stoga pocnimo.
+Pred godinu dana dobio sam ideju napraviti RolePlay server, ali sa poboljÅ¡anom vezom
+RolePlay-a i gameplaya, kako bi oboje doÅ¡lo do izrazaja te igru ucinilo zanimljivom jer
+je Balkanski samp zaobisao GamePlay koji je kljucni faktor za dobar SAMP server.
+Stoga sam krenuo u skriptanje od 0 novog servera koji sam nazvao Contry RolePlay,
+kasnije sam i smislio ime za zajednicu koja je BalkanNation te se nece mjenjati.
+Kao novost u serveru postavio sam igru u Contry djelu Los Santosa iz razloga sto isti
+nisu dovoljno istrazeni te uvedeni u igru na Balkanskim serverima (naravno uz izuzetke).
+Stoga ce igraci istrazivati te djelove San Andreasa te imati dojam kao da nikada nisu
+niti igrali SAMP.
+GamePlay se za razliku od drugih servera ne bazira na obavljanju poslova kako bi igrac
+imao sto vise novaca, nego se bazira na odnosima izmeÄ‘u igraÄa (forsiranje igraÄa da
+se udruÅ¾e s drugim igraÄima u igru sto igru cini zamimljivijom) te borba protiv ostalih
+skupina igraca (utrke, dm, kupovina kuca/firmi). Do sada igraci su igrali dosta "usamljeno",
+na ovom serveru prateci GamePlay stvorit cete nova prijateljstva za vrijeme igre.
+Da ne oduzujem, za one koji zele vise nauciti o ovom serveru i kompletno svemu sto on
+sadrzi, molio bi Vas da nastavite sa citanjem ovog posta u kojem cu Vam u detalje objasniti
+kompletno funkcioniranje cijelog servera radi lakÅ¡eg starta igre.
+Moj savjet Vam je da igru ne zapocinjete sami nego s 3-4 prijatelja jer cete lakse i brze
+napredovati u igri u smislu da doznajete nove stvari i djelite ih meÄ‘usobno, dok ako igrate
+sami te cete iste stvari doznavati sporije te ce Vas drugi igraci preteci.
+(http://i1-games.softpedia-static.com/screenshots/GTA-San-Andreas-SA-MP-Server_1.jpg)
+(http://ewgk.com/uploads/posts/2012-05/1337266358_gtasanandreashoy.jpg)
+(http://img1.wikia.nocookie.net/__cb20100409175032/gtawiki/images
+/1/1a/Montgomery.jpg)
+1.3
+Uvod u vrstu i glavne karakteristike servera
+Odštampaj stranicu - BalkanNation: Contry RolePlay v1.0 BETA [OT... https://balkan-samp.com/forum/index.php?action=printpage;topic=86789.0
+3 od 27 21.6.2021. 18:41BalkanNation: Contry RolePlay server u mnogim se stvarima razlikuje od drugih Balkanskih
+servera na koje je navikla vecina publike, glavni razlog za tu naviku je sto se trenutno za
+igru nudi samo ista vrsta servera koja je najpopularnija (HardPlay) s 1000 pravila koja se
+moraju postivati.
+Moje (Luka_Horvat) iskreno misljenje je da su Balkanski skripteri koji otvaraju servere
+mozda malo predoslovno shvatila sva pravila, tj da su ih na krivi nacin prenjeli u igru te
+uvelike unistila GamePlay na serverima.
+Glavna karakteristika BalkanNation:Contry RolePlay servera nije novitet, nego vracanje
+malo
+u proslost a to je slobodna komunikacija meÄ‘u igracima koja ih ne koci da koriste odvojeno
+IC i OOC chat, te na RP nacin postavljaju pitanja te tako komuniciraju te doznaju neke
+stvari
+o drugim igracima. BalkanNation: Contry RolePlay vratio se na staro te dopusta slobodnu
+komunikaciju medu igracima (naravno bez psovki, vrijedanja itd.) koja ce podignuti
+gameplay,
+dok RolePlay ipak nece toliko patiti zbog te opcije.
+Druge sporedne karakteristike koje su drugi serveri ukinuli (Player VS Player, Guns From
+Ass,
+Bunny Hope, IC, OOC) smo ukinuli jer s time pati GamePlay. Igrice igramo jer su drugacije
+od
+stvarnog zivota, stoga je po nasem misljenu lose braniti neke stvari koje su glavni
+developeri
+San Andreasa postavili tako, i svi smo navikli na njih igrajuci Singleplayer. Braniti igracima
+da
+trce "kada je nepotrebno", braniti im da voze brzo, braniti im da pucaju iz auta (s
+suvozaceva
+mjesta), braniti im da skacu sa zgrade ili cine ikoju radnju je besmisleno jer ipak je to
+igrica.
+Sva ta pravila ne postoje na BalkanNationu sto cini ovaj RolePlay server sasvim drugacijim.
+Od jos ostalih karakteristika koje ce zanimati druge igrace a to je Administracija.
+Administracija
+na serveru biti ce anonimna sto znaci da u nitijednom trenutku necete znati tko je
+administrator,
+te dali je on online. Naravno kroz neko vrijeme saznati ce se koji su administratori na
+serveru,
+ali ne postoji komanda ili nacin da se u igri dozna njihovo ime. Drugi serveri koriste
+administratorski
+polozaj da bi se odredeni igraci hvalili njime, dok nama to nije potrebno jer cemo imati
+administratore
+koji su tu da se zabave na serveru a ne da "glume face". Od ostalih stvari koje Vam nisu
+toliko bitne
+ali eto da znate, administratori nemaju levele, ima samo dali su administratori ili nisu.
+Na serveru takoder postoje i GameMasteri koji su ti kako bi samo pomogli novim igracima
+tako sto im odgovaraju na pitanja, ali vise o GameMasterima u sekciji GameMasteri.
+Na serveru je takoder i vraceno da se moze uci u igracev auto ako ga nije zakljucao, te
+za razliku od drugih "amaterskih" servera na kojima se moze uci u auto i onda su izbaceni
+iz njega te im pise da nemogu uci u auto (a upravo su usli) na BalkanNation: Contry
+RolePlay
+serveru ukoliko je auto zakljucan moci cete uci, ukoliko nije necete, te naravno nece
+vam pisati tko je vlasnik. Takoder na serveru postoje i auti koji ne sluze nikakvoj svrsi osim
+da ih igraci mogu uzeti i voziti besplatno, znaci samo najobicniji jer je ovo ipak igra.
+(http://i308.photobucket.com/albums/kk347/Lukeprice92/sa-mp-007-2.png)
+(http://i1.ytimg.com/vi/DfclvwTvLTo/maxresdefault.jpg) (http://i61.photobucket.com
+Odštampaj stranicu - BalkanNation: Contry RolePlay v1.0 BETA [OT... https://balkan-samp.com/forum/index.php?action=printpage;topic=86789.0
+4 od 27 21.6.2021. 18:41/albums/h56/fat_kiwi996/GTA/sa-mp-054.png)
+1.4
+Plan rada servera
+Server je otvoren 16.3.2014. godine ali v1.0 BETA kako bi se skripta testirala kompletno
+od igraca koji imaju volje za testiranje (te su time naravno nagradeni) kako bi se uklonili
+svi BUG-ovi (naravno nitijedna skripta nije savrsena neke bugove nikada ne otkrijemo),
+za razliku od drugih servera koji otvore server te onda pronalaze bugove te ponovno
+i ponovno resetiraju i unistavaju uzitak igre na njihovom serveru. BalkanNation: Contry
+RolePlay
+server ce se resetirati samo u periodu od 00:00h do 06:00h ujutro sto znaci da u tom
+periodu mozete ocekivati restart servera ako ga moramo updateati ili nesto izmjeniti.
+TakoÄ‘er sa strane servera cemo imati po ptorebi jos jedan server gdje cemo odvojeno
+testirati skriptu kako bi igraci i dalje mogli igrati na nasem serveru a ne da ga gasimo
+i unistavamo igru igracima sto moraju cekati ponovno otvorenje servera.
+Server planiramo otvoriti zapravo 30.3.2014. u 18:00h v1.0 BETA verziju (naravno
+biti ce jos BETA da potvrdimo da vise nema bugova, ukoliko se u roku mjesec dana
+ne pronade bugova micemo BETA). Tako cemo usput updateati skriptu te dodavati
+nove stvari u skriptu. Nakon pocetka igre svi statsi biti ce dostupni i aktivni 1 godinu
+nakon cega planiramo v2.0 verziju te Global Restart ili ponovno kretanje u igru od pocetka,
+s time da Premium koirsnicima se prebacuje Premium !
+Otvorenje servera biti ce nadamo se posjeceno u velikom broju te da ce se taj broj
+i zadrzati na serveru. Na otvorenju biti ce par evenata naravno iz zabave s prvim
+nagradama (bizz, kuca, auto...).
+(http://i1.ytimg.com/vi/e9WqyK7SSpI/hqdefault.jpg) (http://img846.imageshack.us
+/img846/640/samp199ov.png) (http://img2.wikia.nocookie.net/__cb20080620052225
+/gtawiki/images/4/42/BoneCounty.jpg)
+1.5
+GamePlay vs. RolePlay
+Dok nitijedan Balkanski server to nije gledao na ovaj nacin BalkanNation: Contry RolePlay
+je prvi server koji je izbalansirao GamePlay i RolePlay na SAMP serveru te ce i dalje
+s daljnim skriptanjem servera i ostalim nadogradnjama uciniti server jos boljim. Server je
+planiran da sadrzi mnogo aktivnosti koje se mogu raditi u stvarnom zivotu ali ne da
+te iste aktivnosti igraca tjeraju da radi dosadne stvari: svima dobro poznat posao Vrtlara
+koji se vozi u krug i skuplja checkpointe kako bi zaradio novac. BalkanNation: Contry
+RolePlay
+se vratio par godina u nazad s GamePlayem koji su tada imali RolePlay serveri na Balkanu
+(za one starije sampere koji se sjecaju dobrog starog gf moda i zabavu koju su imali na
+njemu).
+Od RolePlay stvari BalkanNation je zadrzao: vlasnistvo nad kucama, vlasnistvo nad
+firmama,
+kupovinu auta, mnogo aktivnosti, poslove, ilegalne poslove, organizacije, mafije, koje je
+prilagodio
+kako bi bili zanimljiviji igri. Nebi bas bilo zabavno kada biste 50% vase igre biti prisiljeni
+raditi
+neki posao (recimo posao vrtlara kao sto sam gore napisao), stoga je bitno jako da se odrzi
+razina GamePlay-a.
+Odštampaj stranicu - BalkanNation: Contry RolePlay v1.0 BETA [OT... https://balkan-samp.com/forum/index.php?action=printpage;topic=86789.0
+5 od 27 21.6.2021. 18:41A od stvari koje cine jako dobar GamePlay to su poboljsani stats, systemi koji vise nisu
+dinamicni,
+nove funkcije koje pruzaju novije verzije SA:MP klijenta, originalna SAMP mapa bez
+itijednog
+dodanog objekta koji ne sluzi necemu (dodali smo samo grafite i busne stanice), povezani
+systemi
+koji igrace tjeraju da igraju u drustvu s drugim igracima, ponistavanje svih pravila koje
+"dosadni"
+Balkanski serveri trenutno imaju koji ga uvelike unistavaju. Zapravo BalkanNation: Contry
+RolePlay
+ce biti ono sto je San Andreas Singleplayer bio na prvom mjestu, zabavna igrica u kojoj
+imas bandu
+te obavljas misije, samo umjesto tih misija ti ces birati sto zelis biti. Jednostavno igra na
+serveru
+je uvjetovana tvojim odabirom, ne odabirom nekog Administratora.
+BalkanNation: Contry RolePlay stvorio je balans izmedu GamePlay-a te RolePlay-a koji je
+uvelike zaboravljen u Balkanskom sampu (trenutno) te vlasnici/skripteri servera se previse
+posvecuju na RolePlay.
+(http://sa-mp.com/screens/s022_3.png) (http://stephen.jonesing.net/wp-content/uploads
+/2013/04/samp5.png) (http://4.bp.blogspot.com/-O1ie1fq9s1k/T6PThCrnAdI
+/AAAAAAAAADg/-OUOClxawaE/s1600/samp.png)
+1.6
+Radnja igre
+Radnja igre na BalkanNation: Contry RolePlay serveru smjestena je u Country dijelu Los
+Santosa. Postoji par razloga od kojih cu ja navesti one koje su logicni za zakljuciti, dok
+su drugi razlozi ipak nasa tajna ali ako procitate par priloga o ljudskoj psihi te sto to u
+igri tjera ljude na ovisnost i vi cete Contry dio San Andreasa pogledati kao savrsenu lokaciju
+za takvo nesto.
+Radnja se odvija u 4 mala gradica a to su: Dillimore (mali gradic u kojem je policijska
+postaja
+te pumpa koju s svojom curom pljackate u Singleplayeru za one koji se sjecaju), Blueberry
+(gradic u kojem je ona velika farma u centru mape te ona velika tvornica), Montgomery
+(gradic
+u kojem je jedina posebna stvar bolnica gdje se spawnate ako umrete u Countryu dok igrate
+Singleplayer) te Palomino Creek (gradic koji nije poseban po nicemu osim sto ima banku
+koju
+takoder pljackate u misiji na Singleplayeru).
+Radnju smo smjestili tamo iz razloga sto je povrsina igre manja te ce se tako stvoriti veca
+gustoca igraca. Ako uzmemo u obzir velicinu Los Santosa i tamo smjestimo 100 igraca to je
+velika povrsina i mali broj igraca, te ce gustocaigraca biti jako malena sto Vam daje dojam
+da
+sami igrate igricu. Sada stavimo 100 igraca u 4 gradica, to je 25 igraca po gradicu, recimo
+da se 5 iz svakog gradica negdje vozi okolnim putem to je 20 igraca po gradicu. Zamislite
+sada 20 igraca koji se voze, trce i druge stvari rade po Countryu, to je veca gustoca i gdje
+god da se okrenete nesto se desava, to je ono sto je zapravo Multiplayer.
+Naravno ima tu i ostalih prijednosti sto su npr. manje potrebnih objekata, svaka kuca/bizz
+mogu
+biti iskoristeni te najveca prijednost je laka prilagodljivost na sve. Od ostalih stvari ima malo
+tajni koje cemo odati kada prijedemo na v2.0 verziju (zapravo onda cemo objaviti v1.0 mod
+kako bi igraci vidjeli da se radi o modu od 0 koji nije slican nitijednom te otvorili svoje
+servere).
+Odštampaj stranicu - BalkanNation: Contry RolePlay v1.0 BETA [OT... https://balkan-samp.com/forum/index.php?action=printpage;topic=86789.0
+6 od 27 21.6.2021. 18:41(http://img1.wikia.nocookie.net/__cb20100409175032/gtawiki/images
+/1/1a/Montgomery.jpg) (http://img2.wikia.nocookie.net/__cb20100409180148/gtawiki
+/images/2/2c/PalominoCreek.jpg) (http://img3.wikia.nocookie.net/__cb20100410192145
+/gtawiki/images/9/93/HamptonBarns.jpg)
+1.7
+Verzija servera te daljnje verzije
+Verzija servera je trenutno v1.0.0 BETA aka Alhambra. v1.0.0 stoji za prvu verziju koju smo
+pustili u igru, updateanjem doci cemo do 1.1.0, 1.1.1, 1.1.2 itd itd verzija. Prva znamenka
+nam
+stoji za cijelokupnu verziju servera, druga znamenka stoji nam za update servera, dok treca
+znamenka nam stoji za popravak nekog bug-a ili manju izmjenu necega.
+Primjetili ste i aka Alhambra. To nam stoji za naziv moda koji cemo mjenjati svaki puta kada
+napravimo veci update ili kao sto sam gore napisao kada se promijeni 2. po redu znamenka
+na verziji. Kao sto postoje Android verzije od A te idu prema Z te imena su kolacici, tako
+cemo
+i mi nazivati verzije servera od A pa prema Z ali ih pojmova sa San Andreasa. Kao pojam A
+izabrali smo Alhambra sto je klub u Singleplayeru, a druge pojmove cemo vidjeti kako cemo
+staviti kada napravimo druge verzije.
+Inace po planu imamo: v1.0.0 - otvorenje, v1.5.0 - stvaranje 2. drzave tj sirenje servera
+na Bone Country, v2.0.0 - stvaranje RolePlay-a onakvoga kakvog sam ga ja (Luka_Horvat)
+uvjek zamislio da bude. U tome cemo naravno imati i 1.1.0 i 1.2.0 itd. u kojima cemo raditi
+manje updatee, ali ovo je trenutno ovako grubo gledani plan verzija.
+[2]
+Pocetak igre
+2.1
+Pravila
+Posto je BalkanNation: Contry RolePlay malo drugaciji server od drugih servera koji su
+trenutno u ponudi za igranje igracima na Balkanu navesti cemo Vam samo par pravila
+koja se morate pridrzavati. Pravila su jednostavna i kratka kako biste ih mogli zapamtiti.
+Ukoliko neko pravilo ovdje nije navedeno to pravilo ne postoji.
+Balkanski igraci su navikli na pravila tipa MG, PG i sl kojih na nasem serveru nece biti,
+jer ta pravila nisu dobro izvedena na ostalim balkanskim serverima. Izvedena su na
+nacin da igracima uskracuje pozitivan GamePlay jer "skripteri" tih servera neznaju
+naskriptati systeme koji ce npr odvojiti IC od OOC.
+Banalan primjer je nova stvar koja se zove "RP-anje", sto znaci da se igrac skroz mora
+ponasati kao da je njegov igrac u igrici realan te nesmije preskociti ogradu koju zapravo
+nebi mogao preskociti, nesmije skociti s malo vece kuce itd, na BalkanNation. Contry
+RolePlay serveru toga nema jer ipak smatramo da je ovo samo igrica te da tim pravilima
+gusimo dobar GamePlay.
+Opca pravila:
+Odštampaj stranicu - BalkanNation: Contry RolePlay v1.0 BETA [OT... https://balkan-samp.com/forum/index.php?action=printpage;topic=86789.0
+7 od 27 21.6.2021. 18:41Zabranjeno psovanje
+Zabranjeno vrijeÄ‘anje
+Zabranjen nacizam
+Zabranjeno pucanje s vozaÄevog sjediÅ¡ta
+Morate poÅ¡tivati administratore
+Zabranjeno reklamiranje drugih zajednica
+Zabranjen bilokakav nacin prevare igraca
+Zabranjeno iskoristavanje bugova
+RolePlay pravila:
+Zabranjeno je vozila ostavljati na mjestima gdje bi to igracima moglo smetati,
+ili preprijeciti put (mostovi, uski prolazi, itd) osim u situacijama kada je to napravljeno
+s nekom namjerom (policijska blokada, mafija napada lokaciju itd).
+Zabranjeno je za vrijeme uhicenja napustati server jer u protivnome dobivate ban
+na 1 dan.
+Zabranjeno je ubijati igrace koji su level 1 osim u slucaju da oni vas napadnu ili da
+su clanovi neke mafije.
+Zabranjeno je odrzavati 2 Live razgovora !
+To su neka pravila kojih nema mnogo ali ih se morate pridrzavati, za nepridrzavanje svakog
+pravila igrac ce se kazniti izbacivanjem iz igre ili s Banom korisnickog racuna na odredeno
+vrijeme za vrijeme kojeg nece moci igrati.
+2.2
+Intro
+Nakon sto izaberes svoj nick u igri te se prikljucis na server prikazati ce ti se nas intro
+koji trenutno nismo vidjeli na drugim serverima ali naravno ima mnogo servera pa su ga
+mozda na nekom serveru vec napravili.
+U intru prikazujemo zahvale svim clanovima koji su pomogli u izgradnji BalkanNation:
+Contry
+RolePlay servera te neke podatke o serveru i sl. Nakon sto intro zavrsi biti ces prebacen u
+Menu gdje ces se moci registrirati.
+Intro se prikazuje samo jednom i to prije registracije, ukoliko se ne registriras te se kasnije
+ponovno connectiras na server intro ce ti se takoder opet prikazati.
+Neke slike za intro:
+(http://www.zaslike.com/files/241oedlqabtkgzlxjzlv.png) (http://www.zaslike.com/files
+/g2wv4nqejsginqvdyd9j.png) (http://www.zaslike.com/files/47m68rjai3lzrrpu8f0p.png)
+(http://www.zaslike.com/files/c9bwnilh84s5qimu8d.png)
+2.3
+Menu
+Na BalkanNation: Contry RolePlay osjetili smo potrebu da trebamo dodati jos
+nesto originalno nalik na San Andreas stoga smo se sjetili da bi prije nego li
+igrac krene u igru i bude primoram logirati se, to isto mogao uciniti iz naseg
+Menu-a.
+Odštampaj stranicu - BalkanNation: Contry RolePlay v1.0 BETA [OT... https://balkan-samp.com/forum/index.php?action=printpage;topic=86789.0
+8 od 27 21.6.2021. 18:41Menu nam na serveru sluzi kako bi se igrac mogao registrirati, logirati, odjaviti,
+pregledati svoju statistiku (koje je mjesto na serveru, 1, 2, 3...), pregledati
+statistiku servera, pronaci nas kontakt, dobiti neku pomoc ili jednostavno klikom
+izaci iz igre.
+Radi boljeg osjecaja biranja biranje se vrsi sa Space tipkom (ako su vam tipke
+za San Andreas ostale na Default postvkama, tj ako ih niste mjenjali) te strijelicama
+gore/dolje. Ukoliko igrac jednostavno zeli u igri vidjeti menu samo upise komandu /menu.
+Neke slike:
+(http://www.zaslike.com/files/aad4o9um3ldkwfq33u6.png) (http://www.zaslike.com/files
+/vs417csdxcavkk4zjpqx.png) (http://www.zaslike.com/files/i43bjh92vtwv5xnul3h.png)
+(http://www.zaslike.com/files/pwvs3msgfe1ewwg9yke9.png)
+2.4
+Kako najbolje zapoceti igru
+Nakon sto se registrirate na redosljedu je da se ukljucite u igru spawnati ce
+Vas u jednom od 4 gradica u Countryu Los Santosa. Nemojte odma uskociti u auto
+i poletjeti u Los Santos jer se tamo ne krece igra te tamo nemate sto vidjeti.
+Kao sto sam u 1. djelu napisao najbolje je da krenete igrati s 3-4 prijatelja jer
+u tom slucaju igrate kao grupa sto je mnogo zanimljivije. Na naÅ¡em teamspeak serveru
+mozete zatraziti da se napravi soba za Vas kako biste tamo mogli pricati s
+Vasim prijateljima i djeliti nova saznanja sa servera.
+Nakon spawna najbolje bi bilo da posjetite jednu od 4 banke te otvorite racun
+u banci kako biste na taj racun mogli dobiti novce koji ce Vam stici od poslodavca.
+Nakon sto ste otvorili racun izaberite jedan od 11 poslova koji se trenutno nude na
+serveru, ili jedan od nekoliko honorarnih poslova (jedina razlika je to sto honorarni
+poslovi zaraÄ‘ujete tako sto prodajete robu igracima te sto vise prodate to vise
+zaradite, dok na normalnim poslovima sto ste veci level dobivate vise novaca).
+U 3. djelu imate vise o poslovima pa si izaberite jednog. Mi gledamo da su 1. level
+igraci pocetnici stoga vas vecina igraca nece ometati, ubijati i sl. 1. level igraci su
+takoder nasoj Administraciji najvise na oku jer nikada oni 20. level nece riskirati
+svoj korisnicki racun s hakiranjem ili krsenjem pravila. Mi Vam savjetujemo da dignete
+svoj level do razine 3. kada cete moci pristupiti nekon mafiji ili organizaciji.
+To je ukratko najbolji put za pocetak na serveru, savjetujemo Vam uz sve to da dignete
+svoj poslovni level sto vise mozete jer kasnije mozete prestati obavljati taj posao
+(ne dati otkaz nego ne raditi vise) ali ce Vam novci svejedno dolaziti, jedino sto
+malo manje jer dok radite posao dobivate i honorar.
+Takoder nemojte zaboraviti kupiti mobitel i VokiToki kako biste mogli lakse komunicirati
+s ostalim igracima.
+2.5
+Kako se zaposliti
+Na BalkanNation: Contry RolePlay je najlaksa stvar zaposliti se. Jednostavno odete
+do firme u kojoj zelite posao te prihvatite obavljanje tog posla. Jednostavno stanete
+na pickup te izaberete prihvati posao. Klikom na Prihvati potvrdujete da zelite taj
+posao i automatski ga pocinjete obavljati.
+Odštampaj stranicu - BalkanNation: Contry RolePlay v1.0 BETA [OT... https://balkan-samp.com/forum/index.php?action=printpage;topic=86789.0
+9 od 27 21.6.2021. 18:41Nakon toga otkljucavaju Vam se vozila od te firme te ih mozete koristiti. Razliciti poslovi
+imaju razne nacine obavljanja poslova ali ih ve mozete jednostavno provjeriti upisivanjem
+/job komande koja ce Vam sve pojasniti.
+Poslovi su dinamicni te se za 1 posao mora obavljati vise funkcija kako bi se stiglo do novog
+levela sto je sasvim novi nacon obavljanja poslova na Balkanskim serverima. BalkanNation
+je stari nacin obavljanja poslova smatrao dosadnim jer se cijelo vrijeme vrti jedno te ista
+radnja
+stoga je osmislio novi nacin. Npr za smetlara postoji vise statistika koje se moraju ispuniti
+kako
+bi igrac digao svoj poslovni level a to su: cisecnje ulica, sakupljanje smeca te odvoz smeca
+na
+smetliste.
+2.6
+Mafije i organizacije
+Na serveru se glavna radnja vrti oko Mafija i organizacija, iako je jedina organizacija
+Policija.
+Policija je na serveru glavna sve dok se neke 2 mafije ne zarate na nekoj lokaciji (pricitajte
+vise
+u mafijama), pocnu prodavati drogu ili krenu ilegalne utrke.
+Za ulazak u policiju potreban je minimalno level 3 te potvrda od lidera koji ce vas prihvatiti
+u policiju nakon sto testira Vase sposobnosti, dok za ulazak u mafiju takoder je potreban
+level
+3 ali je ulazak nesto jednostavniji jer na serveru trenutno imamo 4 mafije.
+Kada je igrac mafijas ima laksi pristup svim potrebnim resursima (oruzjima, drogi, autima i
+ostalome).
+Zato je igranje u grupi bolje jer svaki igrac moze imati razliciti ilegalni posao te donositi
+svima
+drugima razlicite resurse koji su trazeni.
+Glavna igra (kao i na San Andreasu) vodi se izmedu Mafija i Policije jer mafije izmedu sebe
+zele stvoriti prevlast na gradicima jer kasnije tuda mogu obavljati poslove, dok policija
+zeli smiriti mafije te uhititi igrace u tim mafijama.
+Za vise informacija pogledajte dio o Mafijama i Organizacijama.
+[3]
+Poslovi
+3.1
+Postar
+Postar je posao u kojem igrac jednostavno djeli posiljke kucama i firmama, te obavlja
+dostavu posiljaka izmedu dva gradica. To je jednostavan posao u kojem se vrlo brzo
+napreduje
+te se postize veca placa.
+Odštampaj stranicu - BalkanNation: Contry RolePlay v1.0 BETA [OT... https://balkan-samp.com/forum/index.php?action=printpage;topic=86789.0
+10 od 27 21.6.2021. 18:413.2
+Smetlar
+Smetlar je drugi posao koji je takoder vrlo jednostavno za obavljati. Igrac ima u opisu posla
+ciscenje ulica te sakupljanje i odvoz smeca iz kuci i firmi. Posao se obavlja jednostavno,
+te novijim igracima nebi trebao biti problem obavljati ovaj posao.
+3.3
+Mehanicar
+Posao mehanicara nije za nove igrace. Mehanicar je osoba koja igracima u nevolji moze
+popraviti auto ili mu nadotociti goriva. To je posao u kojem je najbitnija brzina jer kada
+se igrac zatekne u nevolji najbrzi mehanicar koji stigne do igraca mu moze pomoci.
+Takoder postoji i nadotakanje goriv aza sto je potrebno da igrac ima zakacenu prikolicu
+za svoj mehanicarski auto s horivom u njoj. Tako mu mehanicar pretoci odredenu kolicinu
+goriva samo kako bi igrac mogao stici do benziske postaje i nadotociti gorivo.
+3.4
+Farmer
+Farmer je vrlo zabavan posao koji nije za sve igrace. U poslu farmera postoji mnogo opcija
+koje se obavljaju. Farmer mora voziti traktor, kombajn te mali kamioncic kako bi obje farme
+drzao u funkciji.
+Jedina mana je sto ovaj posao ima spora vozila koja se nece svidjeti svim igracima.
+3.5
+Doktor
+Doktor je jos jedan posao na serveru koji ce jako biti trazen ali od mafija.
+Doktor je osoba koja ljeci druge igrace tako sto im povisuje razinu health-a,
+te im naplacuje tu uslugu. Takoder doktor ima i kucne posjete koje mora
+obavljati kako posao nebi bio monoton.
+3.6
+Autoprijevoznik
+Autoprijevoznik je posao koji je izasao iz vozaca autobusa te taxiste. Autoprijevoznik
+na BalkanNation: Contry RolePlay serveru je posao koji se bazira na prijevozu osoba
+(izmisljenih ne igraca jer mislimo da se premalo igraca vozi taxijima na RolePlay serverima
+kako bi se taj system uopce radio) od mjesta do mjesta, te takoder voznja gradskih ruta
+autobusima.
+Autoprijevoznik se svoju ndimenziju dobiti tek u v1.5.0 verziji skripte kada ce se rute
+povecati na Bone Contry ali smo ga vec sada dodali. Svidjeti ce se igracima koji vole
+voziti velik vozila.
+3.7
+Odštampaj stranicu - BalkanNation: Contry RolePlay v1.0 BETA [OT... https://balkan-samp.com/forum/index.php?action=printpage;topic=86789.0
+11 od 27 21.6.2021. 18:41Vozac kamiona
+Vozac kamiona je posao koji se bazina na prijevozu paketa s jednog mjesta na drugo,
+bilo to meÄ‘ugradsko ili gradsko. Vozac kamiona je za one koji vole puno voziti vozila te
+uzivaju u voznji velikih kamiona.
+Trenutno u ponudi nema voznja kamiona s prikolicama jer Contry nema bas potrebe
+da se oni ubace u igru, mada na updateu stizu i oni koji ce ovaj posao uciniti jos
+zanimljivijim.
+3.8
+Novinar
+Novinar je posao za koji ocekujemo da ce biti najpopularniji na serveru. Za razliku od
+Novinara na ostalim Balkanskim serverima koji spada pod organizaciju mi smo ga odlucili
+staviti pod posao jer je sasvim nepotrebno da ima kontrolu lidera koliko ce imati clanova
+i ostalo.
+Novinari objavljuju clanke, razvoze clanke i sl, te naravno najveca prijednost novinara
+je to sto mogu obavljati Live govor s igracima na serveru, koji nece pricati o dosadnim
+temama kao na ostalim serverima, nego pricati s Mafijasima i sl koji ce govoriti o stvarima
+vezanim za GamePlay a ne za nesto zvan servera (s izuzecima)
+3.9
+Mrtvozornik
+Mrtvozornik je posao koji obavljaju igraci koji vole voziti aute opcenito. Trenutno se
+u poslo samo prevoze mrtvi i obavlja autopsija ali uskoro to sve stize na jedan novi
+level koji je trenutno tajna.
+Mrtvozornik je sasvim jednostavan posao koji cete lako shvatiti te s jos vecom lakocom
+dizati levele bez problema.
+3.10
+Dostavljac pica
+Dostavljac pica (sokova itd, ne pizza) je posao u kojem s kamioncicem razvozite piÄ‡e po
+firmama, kucama i kaficima te takoder vozite sokove u skladiste. Posao je jako zabavan
+te ce ga igraci obozavati.
+Posao je takoder jako jednostavan te ima vise statistika da se ispuni kako bi se doslo na
+novi level sto je jako dobro za GamePlay te igracu nikada nece biti dosadno.
+3.11
+Tiskar
+Tiskar je posao koji je jako jednostavan a to je razvoz produkata od tiskare koji su novine
+i licence. Dobar je za nove igrace koji zele brzo napredovati i stici do vece place
+[4]
+Odštampaj stranicu - BalkanNation: Contry RolePlay v1.0 BETA [OT... https://balkan-samp.com/forum/index.php?action=printpage;topic=86789.0
+12 od 27 21.6.2021. 18:41Ilegalni poslovi
+4.1
+Hitman
+Hitman je posao koji trazi vjestinu od igraca da pronaÄ‘e odredenu metu te je eliminira
+sa sto manje buke i pozornosti ostalih igraca. Hitman ima uredaj s kojim prati mobilni
+siglan korisnika te ga tako locira u krugu od 50m te ga tamo kasnije mora pronaci.
+Meta se moze izvuci tako da iskljuci mobitel ukoliko ga ne koristi te ga Hitman nece
+moci pronaci (osim ako ga slucajno ne sretne negdje). Takoder Hitman mora poznavati
+sva 4 gradica kako bi sto bre i lakse pronasao metu jer je ona stalnou pokretu.
+Prijednost ovoh ilegalnog posla je sto Hitman u svakom trenutnu moze znati gdje je
+neki igrac ako on ima ukljucen mobitel, tako moze pratiti taj signal ukoliko zna da je
+neki igrac policajac da vidi gdje se nalazi i dali ih prati, jako korisno u nekim situacijama.
+4.2
+Kradljivac auta
+Kradljivac auta je posao u kojem igrac mora pronaci auto (auto mora biti od nekog igraca
+a ne neki auto kojim se obavlja neki posao) koji je otkljucan te uci u njega. Nakon sto
+ude u njega upise komandu te mu se na odredenoj lokaciji stvori checkpoint u koji
+mora odvesti taj auto. S auta se skidaju svi dobri djelovi te je kradljivac auta dobio
+onoliko koliko taj auto otprilike vrijedi ali samo postotak, sa vecim levelom dobije veci
+postotak.
+Prijednost ovog ilegalnog posla je sto taj igrac koji ga obavlja dobiva popust od 75% pri
+kupovini auta, te za vrlo malene novce moze kupiti jako dobar auto !
+4.3
+Ulicni trkac
+Ulicni trkac je najzanimljiviji ilegalni posao na serveru. U sredistu noci kada se policija
+najmanje
+nada zapocinju ilegalne utrke (00.00 - 06.00 > to je vrijeme u kojem pocinje utrka, ali
+vrijeme na
+serveru koje je napisano iznat healtha, negdje u tom vremenu je nasumicno izabrano da
+pocne
+utrka). Ilegalni trkac kako bi se pridruzio u utrku mora imati barem 1 tunning na autu.
+Policija moze lagano prepoznati kada su zapocele ilegalne utrke ako vidi da se auta koji su
+tunirani skupilo na jednom mjestu te se krenu trkati. Prijednost ovog posla je ta sto igraci
+koji
+su ulicni trkaci imaju popust od 75% na sve tunning djelove.
+4.4
+Pljackas
+Pljackas je posao koji obavljaju samo najstrucniji igraci koji na brzinu isprazne sef te
+pobjegnu
+Odštampaj stranicu - BalkanNation: Contry RolePlay v1.0 BETA [OT... https://balkan-samp.com/forum/index.php?action=printpage;topic=86789.0
+13 od 27 21.6.2021. 18:41policiji. Pljackas ima u opciji opljackati banku, firmu, kucu ili tisak te nakon pljacke ima
+vrijeme
+u kojem vise nece pljackati kako ganebi prelagano otkrili.
+Glavna prijednost pljackasa je ta sto ima mnogo novaca koji moze trositi na bilosto. Jedina
+je
+mana pljackasa sto moze pljackati samo one stvari koje se nalaze na teritoriju od njegove
+mafije sto znaci da ne moze pljackati npr Benzisku postaju ako se ona nalazi na teritoriju
+od druge mafije i sl.
+4.5
+Diler
+Diler je ilegalni posao koji je najopasniji za raditi ali se jako brzo zaraÄ‘uje. Diler moze
+prodavati
+oruzja i drogu ali samo na lokacijama koja njegova mafija posjeduje. Takoder jedina
+prijednost
+dilera nad drugim igracima je ta sto moze imati veliku kolicinu droge i oruzja koje djeli
+izmedu
+svoje mafije kako bi ona bila naprednija.
+S vecim levelom igrac moze prodavati vise oruzja te bolja oruzja.
+[5]
+Mafije i organizacije
+5.1
+Policija
+Policija je jedina organizacija na serveru koja se brine za mir i pravdu, koja pokusva
+pod svaku cijenu uhititi sve igrace koji su u prekrsaju (ubojstva, voznja auta bez vozacke
+itd).
+Policija preko VokiToki-a ili Radia u autu dobiva pozive od gradana kada je neko zlocin u
+toku
+stoga ako patrolira sto je blize nekom prijavljenom mjestu prije ce moci reagirati i uhititi
+osumljicene.
+Takoder ce policija kao organizacija moci imati par policajaca pod laznim dilerima, trkacima i
+ostalim
+ilegalnim poslovima stoga pazite kome sto pricate.
+Policajac takoder moze biti clan i policije i mafije te raditi za jednu ili drugu stranu stoga
+dobro provjerite igraca prije nego li s njim stupite u kontakt te mu pocnete odavati neke
+stvari.
+5.2
+Seville Families
+Seville Famillies je mafija koja se smjestila u gradicu Palomino Creek i tamo ima svoju
+glavnu
+kucu. Najudaljenija je od policijske postaje stoga procjenujemo da ce raditi najvise zlocina.
+Odštampaj stranicu - BalkanNation: Contry RolePlay v1.0 BETA [OT... https://balkan-samp.com/forum/index.php?action=printpage;topic=86789.0
+14 od 27 21.6.2021. 18:415.3
+Los Aztecas
+Los Aztecas je mafija koja se smjestila u gradicu Montgomery te ima mnogo firmi oko sebe
+koje su savrsen pljen za njene pljackase.
+5.4
+Vagos
+Vagos je mafija koja ima smjestaj u Blueberry-u. Ostalo je sve kao i za druge mafije
+5.5
+Rifa
+Rifa je takoder jos jedna mafija na servreu koja je smjestena najblize policijskoj postali
+ali sto joj nece smetati da obavlja svoju mafijasku duznost.
+5.6
+Kazne i prekrsaji
+Na serveru igraci koji imaju wanted level do 6 ne moraju ici u zatvor nego su samo
+nuzni platiti kaznu za svoj zlocin u visini koju odreduje policija. To su male kazne
+i prekrsaji koji se radi poboljsanog GamePlay-a nece tretirati kao kazne da igrac
+mora ici u zatvor.
+Ukoliko igrac u odredenom roku ne plati kaznu dodati ce mu se jos wanted levela
+jer nije platio kaznu te tek onda ukoliko mu to prede 6. wanted level ide u zatvor.
+Na serveru ima 36 wanted levela te za svakih 6 igracu se postavlja po 1 zvijezdica.
+Po RolePlay-u igrac nebi smijeo znati da je trazen te da ga policija trazi osim ako negdje
+to ne procita, ali to bi gusilo GamePlay pa smo ipak odlucili da po zvijezdicama zna
+da ga policija ganja.
+5.7
+Zatvor
+Vrijeme u zatvoru nismo ko drugi serveri stavili da je u satima nego minutama. Na ostalim
+Balkanskim serverima vrijeme zatvora bude i do 6 stvarnih sati u zatvoru sto je previse.
+Na BalkanNation: Contry RolePlay-u je vrijeme zatvora odredeno u wanted levelu, sto znaci
+ukoliko imate wanted level 20 idete 20 minuta u zatvor. Bezveze bi bilo da idete duze jer
+to rusi GamePlay jer se ipak igra bazira na mafijama.
+Da biste maksimalno zavrsili u zatvoru morate 3 puta opljackati banku za sto trebate
+provesti jako puno online te bjezeci policiji. Igrac gubi svakih 3 sata u igri po 1 wanted
+level sto znaci da zapravo gubi po 1 wanted level svakih 7 i pol stvarnih minuta, dok
+mu zapis o zlocinu ipak ostaje.
+Odštampaj stranicu - BalkanNation: Contry RolePlay v1.0 BETA [OT... https://balkan-samp.com/forum/index.php?action=printpage;topic=86789.0
+15 od 27 21.6.2021. 18:415.8
+Dojave zlocina i razina povjerenja
+Na BalkanNation: Contry RolePlay naici cete na jos jednu unikatnost koja radi na
+nacin da prema razini povjerenja policiji salje dojave o zlocinu. Sigurno u stvarnom zivotu
+niste culi da je netko prijavio ubojstvo u centru neke mafijaske favele, stoga smo mi
+dobili ideju da to takoder iskoristimo u nasu prijednost.
+Policija ima na mapi (kada je na duznosti) poredane gangzone, po 4 u svakom gradicu,
+po kojima kada se krece dize razinu respekta, kao u stvarnom svijetu sto vise policija
+patrolira po nekom kraju tamo ce biti manje zlocina. I tu se stvara povjerenje virtualnih
+gradana koji prijavljuju zlocine jednostavnom matemarickom racunicom.
+Recimo da netko pljacka kiosk i da je razina policijskog povjerenja u A slucaju 0%, a da
+je u B slucaju 100%, te u C slucaju da je igrac izvan policijske zone. U slucaju A 1% je
+sansa da se prijavi zlocin, u slucaju B 50% sansa je da se prijavi zlocin te u slucaju C
+je 25% da se prijavi zlocin. Sve je to dio nasumicnih brojeva (random()) koji u stvarnosti
+simuliraju dali je netko vidio od gradana i prijavio zlocin ili ne.
+Tako funkcionira taj dinamicni prijavitelj zlocina na BalkanNation: Contry RolePlay serveru
+koji RolePlay dovodi na novu razinu igre.
+5.9
+Mafija gangzone i ratovi za teritorije
+Gangzone su stvar koja postoji na SAMPu vec od najranijih verzija ali ih nikada
+drui Balkanski serveri nisu stavljali sto zbog znanja sto zbog vjestine te nacina
+na koje se one mogu iskoristiti kako bi postale centar GamePlay-a na serverima.
+BalkanNation: Contry RolePlay je jedini server na Balkanu koji ima gangzone koje
+odreduju teritorij vlasti koji ima mafija. Jednostavno je, kada je igrac u mafiji ako je
+teritorij pod vlascu njihove mafije taj ce teritorij biti zelene boje, a ako je pod
+vlascu druge mafije biti ce crvene boje.
+Drzanje teritorija pod vlasti je dosta tezak izazov, a uvjetuju ga 2 stvari, a to je
+odanost teritorija i grafiti od mafije. odanost teritorija odreduje se od 1 do 100
+a to su virtualni gradani koji su odani toj mafiji. Sve dok je odanost iznad 80
+druga mafija ne moze napasti taj teritorij, a odanost pada 1% u 2 minute. Odanost
+se dize tako sto clan mafije patrolira po tom teritoriju kao u stvarnom zivotu.
+Druga stvar koja uvjetuje to su grafiti o kojima vise mozete procitati u Grafiti sekciji.
+Stoga ukoliko mafija zeli napasti teritorij druge mafije odanost mora pasti ispod
+80% te ta mafija mora imati presprejano vise od 50% grafita kako bi mogli napasti
+teritorij, te takoder teritorij se moze napasti samo preko noci na serveru a to je
+od 22:00 do 06.00 (nemojte mjesati vrijeme na serveru i stvarno vrijeme).
+Nakon sto mafija napadne druga mafija je obavjestena za obranu, nakon sto to vrijeme
+pripreme prode rat pocinje izmedu 2 mafije te igracima u ratu se iznad glave napise
+koje su mafije pripadnici kako bi drugi igraci znali koga treba ubiti. Ukoliko napadaci ubiju
+sve branitelje osvajaju teritorij, ukoliko branitelji ubiju sve napadace ili barem 1 branitelj
+ostane ziv mafija je uspjesno obranila svoj teritorij.
+Policija ce doznati da se desava rat ukoliko primjeti puno pucnjava, te naravno dobiti
+ce prijave gradana za ubojstva.
+5.10
+Odštampaj stranicu - BalkanNation: Contry RolePlay v1.0 BETA [OT... https://balkan-samp.com/forum/index.php?action=printpage;topic=86789.0
+16 od 27 21.6.2021. 18:41Safehouse za mafiju
+Shvaka mafija ima SafeHouse sto znaci sigurnu kucu u koju nemoze uci nitko osim mafije.
+Cilj je bio na serveru omoguciti pripadnicima mafije radi GamePlay-a da se ipak imaju
+negdje za sakriti od policije i svih nemani sto ih prate i pokusavaju uhititi ili ubiti.
+Safehouse je za mafiju jedino sigurno mjesto (nije skroz roleplay ali za sada je jedina stvar
+koja mafijasima moze uciniti bolji GamePlay). Igrac se moze sakriti i tako da leti u
+helikopteru
+ali se i tamo nakon nekog vremena isprazni gorivo i opet je ranjiv.
+Safehouse je zapravo zatvorena firma, te je smjesten tamo gdje je smjestena ta mafija,
+za lokacije procitajte vise u 5.2, 5.3, 5.4, 5.5.
+5.12
+Mafija grafiti
+Takoder postoji jos jedna stvar koja i nije toliko nova ali nitko nije dobio ideju iskoristiti
+ju na jedan dobar nacin, sve dok mi nismo smislili BalkanNation: Contry RolePlay. San
+Andreas
+je napravio u Singleplayeru prebojavanje grafita drugih mafija kojih je bilo ja mislim 100 na
+mapi,
+te ih je igrac trebao naci i sve prebojati.
+BalkanNation: Contry RolePlay je to iskoristio takoder ali na malo drugaciji nacin. U svakom
+gradicu
+nalazi se otprilike 100 lokacija za grafite te svaka mafija ima svoji grafit. Grafiti su tu kako
+bi
+pokazali moc mafije koja ga kontrolira te branila drugim mafijama da ga osvoje dok ne
+prebojaju
+vise od 50% tagova na tom teritoriju.
+Znaci mafija koja zeli napasti teritorij mora na njemu prvo presprejati 50% grafita sto znaci
+da
+prije napada druga mafija moze vidjeti da se druga mafija sprema u napad te se dobro
+pripremiti
+i obraniti teritorij.
+Grafiti se mogu sprejati samo od 22:00 do 06:00 po server vremenu sto znaci da ih necete
+moci sprejati dok je dan na serveru. Tako ce igraci imati vremena pripremiti za vecernje
+napade
+pored toga sto ce dok je dan na serveru obavljati razne poslove i legalne radnje.
+[7]
+Systemi
+7.1
+Bankovni system
+Bankovni system je jako jednostavan na nasem serveru. Kada se igrac ukljuci u igru
+najbolje
+Odštampaj stranicu - BalkanNation: Contry RolePlay v1.0 BETA [OT... https://balkan-samp.com/forum/index.php?action=printpage;topic=86789.0
+17 od 27 21.6.2021. 18:41mu je prvo otici otvoriti bankovni racun na koji ce mu stizati novci. Kada ga otvori stvoriti
+ce mu se TextDraw ispod originalnog mjesta gdje se prikazuje novac te ce igrac tamo vidjeti
+koliko novaca ima na banci.
+U banci mozete na raznim salterima slati/primati/spremati novac u kolicinama kojima god
+zelite, dok ako ste 1. level necete moci primati uplate na racun.
+Takoder je moguce podizanje novaca i izvan banke na Bankomatima, ali je moguce samo
+podizanje bez uplata i sl.
+7.2
+System goriva
+System goriva na BalkanNation: Contry RolePlay-u je originalan i napravljen posebno za
+svako vozilo, stoga vam se nece desavati kao na ostalim Balkanskim serverima da kada
+udete
+na bicikl da Vam pise gorivo jer bicikl neide na gorivo.
+Za svako vozilo definirana je posebna potrosnja stoga svako vozilo trosi vise ili manje od
+drugog vozila, takoder svako vozilo ima i razliciti spremnik goriva u koje stanu razlicite
+kolicine
+goriva. Npr u Nrg 500 stane otprilike 15l goriva dok u Andromadu (avion veliki teretni)
+stane
+otprilike 4000l goriva, tako i Nrg 500 trosi otprilike 7l goriva a Andromada 500l.
+To cete moci vidjeti kada budete vozili razlicite aute do razlicitih destinacija kako potrosnja
+razlicito raste. Ovo je originalna stvar jer ipak RolePlay je da se to tako desava, dok ostali
+balkanski serveri imaju isti rezervar i potrosnju za sva vozila jer neki serveri neznaju
+napraviti,
+dok drugima je to "bezveze".
+7.3
+System vlasnistva vozila
+Tu je takoder kao i na svim ostalim serverima System vlasnistva vozila (COS) koji je na
+BalkanNation: Contry RolePlay-u slican kao i na drugim serverima. Nakon kupnje vozila
+igrac bira boju u kojoj da dobije auto te mu se auto stvori ispred salona a igraca se
+porta u auto.
+Auto se spawna s 5l goriva kako bi bilo dovoljno uputiti se do benziske postaje i natociti
+vise. Auto se spawna kao novi stoga igraci ne moraju popravljati nista. Cijene auta su razne
+od onih od 10000 do onih od 100.000$ (sportski).
+Ukoliko se ovako kupljeni auto unisti/neko ga ukrade auto se unistava i stvara se u
+Mehanicarskoj radionici gdje igrac mora otici te platiti popravak i preuzeti svoje vozilo.
+Bilo bi [cenzura]o da mu neki igrac unisti auto te se auto zauvijek izgubi jer bi to uvelike
+unistilo GamePlay na serveru.
+Tako kupljeni auto moze se urediti (Tunning) te se taj tunning sprema i uvijek ce ostati
+na autu. Takoder i svako ostecenje na autu ce se spremiti sto se kasnije mora popraviti
+kod autolimara.
+7.4
+GPS System
+Odštampaj stranicu - BalkanNation: Contry RolePlay v1.0 BETA [OT... https://balkan-samp.com/forum/index.php?action=printpage;topic=86789.0
+18 od 27 21.6.2021. 18:41Na serveru ce biti i jednostavan GPS system koji ce vam samo ispisivati na kojoj se
+lokaciji trenutno nalazite kako biste se jednostavnije snasli na serveru. Lokacija se
+ispisuje pored Radara. Svaki gradic je podjeljen u 4 djela: Sjeverni, Juzni, Istocni i Zapadni
+dio iz tajnih razloga koji poboljsavaju GamePlay.
+Posto se radnja igra samo za sada u 4 mala gradica nismo dodavali systeme da se igracu
+pokazuje put do neke lokacije i sl jer je nepotrebno
+7.5
+Popups
+Za one koji neznaju sto je ovo to je originalna stvar koji cete prvi puta vidjeti na nasem
+BalkanNation: Contry RolePlay serveru a to su iskocni prozori.
+Dogodilo vam se sigurno na velikim serverima da niste stigli do kraja procitati nesto jer
+se na tim serverima salje veliki broj poruka te poruku koju ste htjeli procitati je otisla.
+BalkanNation: Contry RolePlay dosjetio se ideje da neke stvari ne prikazuje u obliku
+texta za igrace nego u obliku iskocnog prozora.
+Neke stvari se netrebaju ispisivati kao npr: lokacija gdje vam se stvorio checkpoint,
+da vam je dosla nova poruka na mobitel i sl. To se jednostavno prikaze u iskocnom
+prozoru gdje to mozete jednostavnije primjetiti.
+7.6
+Activity system
+Vec dobro poznat svima Activity text koji prikazuje trenutnu aktivnost igraca imati
+cemo i mi na svom serveru jer je taj system neizbjezan kako bi se stvorio potreban
+level RolePlay-a te kako bi drugi igraci doznali sto drugi igrac u datom trenutku radi
+jer ne postoji SAMP izvedba na koju bi to mogli napraviti.
+Primjer je igrac stoji pored sefa i ne radi nista (u tom trenutku onaj tko ga gleda
+ne moze zakljuciti da igrac pljacka sef moze misliti da samo tamo stoji) a iznad
+se ispise svim igracima u blizini: * Luka_Horvat otvara sef i uzima novac !".
+Ovaj system je poznat na svim serverima od najranijih doba RolePlay-a stoga smo
+ga i mi odlucili ostaviti i na nasem serveru !
+7.7
+Dovodenje igraca system[/{]
+Jos jedan system koji donosi nesto i BalkanNationu i Vama, a to je system za
+dovodenje
+igraca koji je vrlo jednostavan, vi dovedete igraca koji ce ostati igrati na serveru,
+a mi
+Vas za to nagradimo.
+Cilj nam je da na taj nacin brze prosirimo zajednicu, te ovim systemom dodatno
+poticemo
+igru u grupi te grupnu registraciju na serveru. Vi oznacite da Vas je doveo prijatelj
+te
+on bude nagraden. Ako 3 vasa prijatelja to naprave te oznace Vas da ste ih doveli
+na
+Odštampaj stranicu - BalkanNation: Contry RolePlay v1.0 BETA [OT... https://balkan-samp.com/forum/index.php?action=printpage;topic=86789.0
+19 od 27 21.6.2021. 18:41server vi cete biti nagradeni s exp bodovima.
+Znaci kada igraca dovedete na server kazete mu da kada bude 3. level da upise
+Vas
+nick sa servera da ste ga doveli na server te buete nagradeni. Stavili smo da je
+potreban najmanje level 3 da nebi doslo do zlonamjernog iskoristavanja ovog
+systema.
+7.8
+Lotto system
+Jos jednostan system na nasem serveru je i Lotto system u kojem se nabrzinu mozete
+obogatiti. Izvlacenje Lotta je u 20:00 po vremenu servera (svakih 1h po stvarnom
+vremenu)
+te je dobitan dinamican.
+Ukoliko u prethodnom izvlacenju ne bude dobitnika Lotto dobitak se povecava za 10.000$ i
+prebacuje u drugi krug sve dok netko ne dobije na Lottu. Na lotu mozete dobiti ukoliko
+pogodite
+broj od 1 do 100.
+Kada pogodite broj sve sto trebate je uputiti se u jednu od kladionica i podignuti svoj
+dobitak.
+7.9
+Ban system
+Kao svaki server i nas mora imati kvalitetan Ban system. Posto osnovni Ban system koji
+nam je dat od strane SAMP developera ima neke nedostatke mi smo unaprijedili vlastiti.
+Nas Ban system omogucuje nam bananje korisnika na odredeni period (u danima) ili
+takoder Ban korisnika zauvijek. System je jednostavan te automatski kalkulira do kada
+ste Banani.
+Igraci koji su banani moci ce se connectirati na server i biti u Menu sekciji ali nece se
+moci logirati i na taj nacin krenuti u igru sve dok njihova kazna ne zavrsi.
+7.10
+Statistika system
+I jedna super ideja koje sa sigurnosti mozemo reci nema na nitijednom Balkanskom
+SAMP serveru, a koju sam ideju dobio gledajuci brata kako igra jednu online igricu,
+to je ideja za statistiku igraca.
+Ne obicnu statistiku koja se provjerava komandom /stats nego koji je igrac po
+redu na serveru. Ova statistika se racuna tako sto provjerava koji igrac ima najvise
+novaca na banci taj je logicno i najbolji igrac na serveru.
+Ovom statistikom postizemo natjecanje medu igracima za bolje mjesto te postizemo
+da igraci razmisle koji put dali zele kupiti bolji auto/firmu/kucu ili ipak zadrzati prvo
+mjesto na ljestvici najboljeg igraca na serveru.
+Odštampaj stranicu - BalkanNation: Contry RolePlay v1.0 BETA [OT... https://balkan-samp.com/forum/index.php?action=printpage;topic=86789.0
+20 od 27 21.6.2021. 18:417.12
+VokiToki system
+VokiToki system je novi i originalan system na BalkanNation: Contry RolePlay serveru
+koji igracima omogucuje timsku komunikaciju na odredenoj ferkvenciji.
+Na serveru postoji oko 4000 raznih ferkvencija na koje mozete postaviti svoj VokiToki
+dok svaka Mafija te Organizacija ima odredenu ferkvenciju koja se mjenja u 08:00 po
+serverskom vremenu.
+Policija na primjer ima odredenu ferkvenciju koja se takoder mjenja, te ukoliko netko
+dozna policijsku ferkvenciju moze doznati kada je prijavljen koji zlocin sto povecava
+GamePlay i RolePlay na serveru.
+Takoder postoji vise vrsta VokiTokia koji rade sa razlicitim dosegom (od 250 - 5000m)
+stoga je i cijena za svaki drugacija. VokiToki ce Vam tek trebati kada zazelite uci
+u neku mafiju ili organizaciju kako biste kontaktirati s drugim igracima ali opet pazite
+sto pricate jer Vas moze netko prisluskivati !
+Naslov: Odg: BalkanNation: Contry RolePlay v1.0 BETA
+Poruka od: Schwarz Mart 20, 2014, 10:57:58 pre podne
+Zaboravio si forum da postavis popravi to, inace opis je super.
+Naslov: Odg: BalkanNation: Contry RolePlay v1.0 BETA
+Poruka od: Gho0sT Mart 20, 2014, 11:09:01 pre podne
+Dobar Opis..Sretno !
+Naslov: Odg: BalkanNation: Contry RolePlay v1.0 BETA
+Poruka od: BalkaNation Mart 20, 2014, 11:24:43 pre podne
+Citat: Schwarz Mart 20, 2014, 10:57:58 pre podne
+Zaboravio si forum da postavis popravi to, inace opis je super.
+Imas gore skracen link skratiti sam morao puno stvari jer je limit 50000 znakova...
+Naslov: Odg: BalkanNation: Contry RolePlay v1.0 BETA
+Poruka od: CADILAB Mart 20, 2014, 11:30:20 pre podne
+Dobar opis, forum je iskopiran
+Naslov: Odg: BalkanNation: Contry RolePlay v1.0 BETA
+Poruka od: Schwarz Mart 20, 2014, 11:40:11 pre podne
+Postavi na vrh opisa cela adresa foruma, takvo je pravilo.
+Naslov: Odg: BalkanNation: Contry RolePlay v1.0 BETA
+Poruka od: Dominic Suarez Mart 20, 2014, 13:03:58 posle podne
+Konektiranje na server vrh, Server closed the connection. ^____^
+Odštampaj stranicu - BalkanNation: Contry RolePlay v1.0 BETA [OT... https://balkan-samp.com/forum/index.php?action=printpage;topic=86789.0
+21 od 27 21.6.2021. 18:41(http://zaslike.com/files/41hj2l5v7ekj3o194biz.png)
+Naslov: Odg: BalkanNation: Contry RolePlay v1.0 BETA
+Poruka od: Vuzimir Mart 20, 2014, 17:12:36 posle podne
+Dobar opis...Srecno vam!
+Naslov: Odg: BalkanNation: Contry RolePlay v1.0 BETA
+Poruka od: SteXi.ılllı. Mart 20, 2014, 18:15:27 posle podne
+Preopsiran opis, sretno
+Naslov: Odg: BalkanNation: Contry RolePlay v1.0 BETA
+Poruka od: Mleko123 Mart 20, 2014, 18:56:16 posle podne
+Super Opis :)
+Sretno
+Naslov: Odg: BalkanNation: Contry RolePlay v1.0 BETA
+Poruka od: Black22 Mart 20, 2014, 20:43:54 posle podne
+super opis ali server me stalno kicka kad oÄu ig
+Naslov: Odg: BalkanNation: Contry RolePlay v1.0 BETA
+Poruka od: Farkias Mart 20, 2014, 20:58:43 posle podne
+odliÄan opis, sretno s serverom, nadam se da Ä‡ete uspjet.
+Naslov: Odg: BalkanNation: Contry RolePlay v1.0 BETA
+Poruka od: BalkaNation Mart 20, 2014, 21:59:13 posle podne
+Citat: Black22 Mart 20, 2014, 20:43:54 posle podne
+super opis ali server me stalno kicka kad oÄu ig
+To kickanje nam se deÅ¡ava Äesto a u kosu nemamo kick funkciju koja kocka igraca bez
+evidencije takobda mislimo da je do ove nove samo verzije ali Ä‡emo viditi
+Naslov: Odg: BalkanNation: Contry RolePlay v1.0 BETA
+Poruka od: BalkaNation Mart 20, 2014, 22:36:45 posle podne
+Citat: BalkaNation Mart 20, 2014, 21:59:13 posle podne
+Citat: Black22 Mart 20, 2014, 20:43:54 posle podne
+super opis ali server me stalno kicka kad oÄu ig
+To kickanje nam se deÅ¡ava Äesto a u kosu nemamo kick funkciju koja kocka igraca bez evidencije takobda mislimo da
+je do ove nove samo verzije ali Ä‡emo viditi
+Evo sve je rijeseno ja se ispricavam jedna greskica u skriptanju mi je bila. Testirao sam
+Anticheat i kada me kickao namjestio sam SetTimerEx na mod za ponavljanje i stalno je
+kickao ID 0 stoga se nitko nije mogao connectati :P
+Naslov: Odg: BalkanNation: Contry RolePlay v1.0 BETA
+Odštampaj stranicu - BalkanNation: Contry RolePlay v1.0 BETA [OT... https://balkan-samp.com/forum/index.php?action=printpage;topic=86789.0
+22 od 27 21.6.2021. 18:41Poruka od: [CH] Raza Mart 20, 2014, 22:45:34 posle podne
+Super opis, sretno
+Naslov: Odg: BalkanNation: Contry RolePlay v1.0 BETA
+Poruka od: TiXoR_ Mart 21, 2014, 09:50:37 pre podne
+super opis, sretno
+Naslov: Odg: BalkanNation: Contry RolePlay v1.0 BETA
+Poruka od: -Makaveli- Mart 21, 2014, 20:12:32 posle podne
+Lijep opis,lijep mod!Sretno vam!
+Naslov: Odg: BalkanNation: Contry RolePlay v1.0 BETA
+Poruka od: caupton Mart 21, 2014, 23:26:51 posle podne
+Evo bas sam usao da vidim kako je i sta je,veoma mi se svidja.
+Ali imas bug koji i nije veliki.
+BUG: AntiCheat
+-Kupujem Quad biranje boje,kupim ga sve lepo i bum,sta kako je
+Ban,Razlog:TeleportHack??
+Naslov: Odg: BalkanNation: Contry RolePlay v1.0 BETA
+Poruka od: Sukna Mart 22, 2014, 09:01:37 pre podne
+Srecno vam !
+Naslov: Odg: BalkanNation: Contry RolePlay v1.0 BETA
+Poruka od: BalkaNation Mart 22, 2014, 18:17:37 posle podne
+Citat: caupton'S Mart 21, 2014, 23:26:51 posle podne
+Evo bas sam usao da vidim kako je i sta je,veoma mi se svidja.
+Ali imas bug koji i nije veliki.
+BUG: AntiCheat
+-Kupujem Quad biranje boje,kupim ga sve lepo i bum,sta kako je Ban,Razlog:TeleportHack??
+S anticheatom trenutno imamo velikih problema ako ih ne sredimo prelazimo na
+junkbustar...
+Naslov: Odg: BalkanNation: Contry RolePlay v1.0 BETA
+Poruka od: BalkaNation Mart 23, 2014, 18:29:35 posle podne
+Evo momci dosta bugova s Anticheatom je rjeseno sada cemo napraviti neke evente pa
+dodite malo :D
+Naslov: Odg: BalkanNation: Contry RolePlay v1.0 BETA
+Poruka od: Drobnjak Mart 23, 2014, 18:41:45 posle podne
+Banova me zbog Teleport Hack :D
+Odštampaj stranicu - BalkanNation: Contry RolePlay v1.0 BETA [OT... https://balkan-samp.com/forum/index.php?action=printpage;topic=86789.0
+23 od 27 21.6.2021. 18:41RjeÅ¡avaj to Luka :D
+Naslov: Odg: BalkanNation: Contry RolePlay v1.0 BETA
+Poruka od: BalkaNation Mart 23, 2014, 18:59:55 posle podne
+Citat: [BS]Drobnjakâ„¢ Mart 23, 2014, 18:41:45 posle podne
+Banova me zbog Teleport Hack :D
+RjeÅ¡avaj to Luka :D
+Evo rjeseno nasao sam gdje je problem...
+Problem je u tome sto server ima komandu za SetPlayerPos ali ta komanda namjesta igracu
+poziciju tek kada dode do njegovog kompjutera sto je otprilike kao i Ping.
+U tom vremenu pokrene se slucajno tu i tamo Anticheat provjera i provjeri poziciju igraca
+GetPlayerPos i kaze serveru staru poziciju igraca. Sada sam napravio odgodu pa cemo viditi
+kako ce raditi slobodno se connect :D
+Naslov: Odg: BalkanNation: Contry RolePlay v1.0 BETA
+Poruka od: Peroxide Mart 26, 2014, 15:10:12 posle podne
+Opis me oduÅ¡evio da se neko ovolko potrudi vidi se da ti je stalo do toga da ti server uspije
+svaka cast
+Naslov: Odg: BalkanNation: Contry RolePlay v1.0 BETA
+Poruka od: yabb3 April 04, 2014, 17:38:02 posle podne
+Citat: Shoorty Mart 20, 2014, 11:30:20 pre podne
+Dobar opis, forum je iskopiran
+Forum tema je kupljena.
+Imamo stalno problema sa antiÄitom, preÄ‡emo na bustera
+Naslov: Odg: BalkanNation: Contry RolePlay v1.0 BETA
+Poruka od: Cold Life April 04, 2014, 19:05:32 posle podne
+Fajn opis, po slikama server nije loÅ¡. Sretno!
+Naslov: Odg: BalkanNation: Contry RolePlay v1.0 BETA
+Poruka od: ×§là¹€×©à¸„ April 04, 2014, 22:06:39 posle podne
+Koliko vidim Äitav ulazak na server je kopiran s CH RPG,djelomicno procitao i vidim da su i
+jos neke ideje pokupljene s drugih servera.Isto tako navode se kao neki "systemi" kao
+unikatni ubiti na svakom drugom serveru ce te ih naÄ‡i.
+Toliko do mene.
+Naslov: Odg: BalkanNation: Contry RolePlay v1.0 BETA
+Poruka od: BalkaNation April 04, 2014, 22:25:10 posle podne
+Citat: ×§là¹€×©à¸„ April 04, 2014, 22:06:39 posle podne
+Odštampaj stranicu - BalkanNation: Contry RolePlay v1.0 BETA [OT... https://balkan-samp.com/forum/index.php?action=printpage;topic=86789.0
+24 od 27 21.6.2021. 18:41Koliko vidim Äitav ulazak na server je kopiran s CH RPG,djelomicno procitao i vidim da su i jos neke ideje pokupljene s
+drugih servera.Isto tako navode se kao neki "systemi" kao unikatni ubiti na svakom drugom serveru ce te ih naÄ‡i.
+Toliko do mene.
+Cekaj jel kopiran system burze, gangwar-a ili busova ? Inace nisam znao da CH ima menu
+na pocetku konektiranja na server te da ima ovakav Intro na serveru koji sam vise kopirao
+od Singleplayera.
+Mozda sam BalkanPlayer kopirao od croherze pa da. Takoder sam kopirao i to sto je mafija
+kompletno od odvojena od organizacija. Ili ipak mozda vokitoki system hmhm...
+Na drugom serveru se mogu naci takoder systemi: bizz, house, mobitel itd itd koji su
+standard za RolePlay STANDARD !
+System burze, mafije, gangwara, utrka, radio playera, menua, statistike i intra su originalni
+systemi koje sam ja napravio, a to sto croherza jedino slicno ima to je intro koji je po
+dizajnu (barem po mom ukusu) malo losiji od mog (ne volim to sto im je sve kockasto).
+Poslovi koji su na drugim serverima organizacije (bolnica, novinari, taxi) su poslovi na mom
+serveru sto je sasvim drugacije.
+Inace molim te napisi mi sto sam ja jos kopirao.
+Hvala :)
+Naslov: Odg: BalkanNation: Contry RolePlay v1.0 BETA
+Poruka od: ×§là¹€×©à¸„ April 04, 2014, 23:51:53 posle podne
+Ma to su ti sve kurac od sistema,a i svaki kurac nazivate sistemom.Mene takve skripte ne
+zanimaju,zato mi ih je mrsko i pravit.Ja nisam s CH,ali uvijek cu reci kad netko pokupi ideju
+s nekog servera i predstavlja je pod svoju.
+Pricas nesto za gangzone,nekakvo neznanje,ovo Å¡to si ti napravio je smijeÅ¡no nazivat
+sistemom.
+Nekakva statistika koja se moze pronaci na mnogim serverima,balkanskim.
+VokiToki,tebi je sistem SendClientMessage....
+Uglavnom dugo sam u ovome i znam prepoznat Å¡ta vrijedi,a Å¡ta ne.
+Naslov: Odg: BalkanNation: Contry RolePlay v1.0 BETA
+Poruka od: BalkaNation April 05, 2014, 01:14:11 pre podne
+Citat: ×§là¹€×©à¸„ April 04, 2014, 23:51:53 posle podne
+Ma to su ti sve [cenzura] od sistema,a i svaki [cenzura] nazivate sistemom.Mene takve skripte ne zanimaju,zato mi ih
+je mrsko i pravit.Ja nisam s CH,ali uvijek cu reci kad netko pokupi ideju s nekog servera i predstavlja je pod svoju.
+Pricas nesto za gangzone,nekakvo neznanje,ovo Å¡to si ti napravio je smijeÅ¡no nazivat sistemom.
+Nekakva statistika koja se moze pronaci na mnogim serverima,balkanskim.
+VokiToki,tebi je sistem SendClientMessage....
+Uglavnom dugo sam u ovome i znam prepoznat Å¡ta vrijedi,a Å¡ta ne.
+Gangzone nije system ? Mafije koje imaju po svakoj zoni rasprsene grafite koje sprejaju
+jedna drugoj, te respekt bodovi za svaku gang zonu koji se dizu i skidaju ovisno o aktivnosti
+neke mafije na njima nisu system ?
+Statistika nije system ? BalkanNation je jedini server na balkanu koji ti pokazuje koji si po
+redu igrac na serveru. Kao sto mnoge online igre prikazuju statistiku od 1 do zadnjeg igraca
+i kaze ti na kojem si ti mjestu tako i BalkanNation, a to naravno za sada nema nitijedan
+server na balkanu...
+Odštampaj stranicu - BalkanNation: Contry RolePlay v1.0 BETA [OT... https://balkan-samp.com/forum/index.php?action=printpage;topic=86789.0
+25 od 27 21.6.2021. 18:41A onda da spomenem i VokiToki system. VokiToki kada kupis imas s raznim dometima (250,
+1000, 5000 metara) i na njemu postoje 2 ferkvencije koje igraci sami postavljaju kako bi
+mogli medusobno komunicirati. Mafije imaju postavljene defaultne ferkvencije na koje
+namjestaju svoje vokitokije kako bi pricali s drugim clanovima...
+Tako naravno ima i PD, te ako neki clan druge mafije dozna za vasu ferkvenciju viditi ce sve
+sta pricate, a naravno nemozete pricati preko nekog imaginarnog /r chata na koji nitko
+nemoze upasti. Takoder tako igraci mogu upasti policiji u ferkvenciju pa doznati ko je sve
+pocinio kakav zlocin te sto policija sve prica...
+To su sve sistemi koji nisu komplicirani, nemora nesto imati preko 10000 redova da bi tek
+onda postalo system. A to tvoje gledanje servera kojeg nisi posjetio, te "zadrtost" prema
+drugacijim SAMP serverima je malo preocigledna ovdje. Uvjek sam govorio i govorit cu,
+SAMP server mozes napraviti originalan i s puno novih stvari, ali neke stvari ipak moras
+zadrzati.
+Sto druge servere onda ne napadamo da po GF modu kopiraju House system i Biznis
+systeme, carownership itd itd ???
+Naslov: Odg: BalkanNation: Contry RolePlay v1.0 BETA
+Poruka od: Angle April 05, 2014, 11:53:26 pre podne
+Citat: ×§là¹€×©à¸„ April 04, 2014, 23:51:53 posle podne
+Ma to su ti sve [cenzura] od sistema,a i svaki [cenzura] nazivate sistemom.Mene takve skripte ne zanimaju,zato mi ih
+je mrsko i pravit.Ja nisam s CH,ali uvijek cu reci kad netko pokupi ideju s nekog servera i predstavlja je pod svoju.
+Pricas nesto za gangzone,nekakvo neznanje,ovo Å¡to si ti napravio je smijeÅ¡no nazivat sistemom.
+Nekakva statistika koja se moze pronaci na mnogim serverima,balkanskim.
+VokiToki,tebi je sistem SendClientMessage....
+Uglavnom dugo sam u ovome i znam prepoznat Å¡ta vrijedi,a Å¡ta ne.
+×§là¹€×©à¸„ mnogo ti je krivo sto ovaj server ima unikatne sisteme za razliku od drugih..
+CH sa ovim serverom mozes uporedjavati samo po broju igraca, a po modu su dva razlicita
+svijeta... I nemoj tu da govoris da sistemi ne valjaju de se to ne mogu nazivati sistemom (
+Mnogo si ga slagao tu ), ovakve sisteme nisam vidio ni na jednom serveru i unukatni su a
+de nam ti pokazi jedan tako slozen sistem pa da vidimo i nemoj vise molim te komentarisati
+ovde vidi se iz aviona da ti je krivo .. BN Svaka cast na modu nadam se da cete uspjeti.
+Naslov: Odg: BalkanNation: Contry RolePlay v1.0 BETA
+Poruka od: ×§là¹€×©à¸„ April 05, 2014, 12:41:42 posle podne
+Omladinci, ja nisam vaÅ¡ih godina pa da me pate lude godine. Kao sto sam rekao ja nisam
+niti na jednom serveru,ali oprat Ä‡u svakog za one stvari koje mislim da mogu.DuÅ¾e sam
+u ovome,jeste s prekidom,a i znam mnogo viÅ¡e.
+Naslov: Odg: BalkanNation: Contry RolePlay v1.0 BETA
+Poruka od: BalkaNation April 05, 2014, 18:07:35 posle podne
+Citat: ×§là¹€×©à¸„ April 05, 2014, 12:41:42 posle podne
+Omladinci, ja nisam vaÅ¡ih godina pa da me pate lude godine. Kao sto sam rekao ja nisam niti na jednom serveru,ali
+oprat Ä‡u svakog za one stvari koje mislim da mogu.DuÅ¾e sam u ovome,jeste s prekidom,a i znam mnogo viÅ¡e.
+Od mene si moÅ¾da viÅ¡e u ovome ja sam poÄeo igrati u razdoblju kada je ch bila samo
+preveden gf mod...ovo Ä‡u iskomentirati vise kada doÄ‘em doma ali nemojmo ovdje
+prepucavati se, doÄ‘i na nas ts pa Ä‡u ti reÄ‡i o tim systemima i o serveru jer Äim tako
+komentiras nisi shvatio bit moga servera. Ako Å¾eliÅ¡ da ti objasnim server u 9 sam doma
+pa se Äujemo ja ta. Ako si dugo u sampu svidjet Ä‡e ti se bn, nezelim da se svadamo
+bezveze :)
+Odštampaj stranicu - BalkanNation: Contry RolePlay v1.0 BETA [OT... https://balkan-samp.com/forum/index.php?action=printpage;topic=86789.0
+26 od 27 21.6.2021. 18:41Naslov: Odg: BalkanNation: Contry RolePlay v1.0 BETA [OTVORENO !]
+Poruka od: BalkaNation April 06, 2014, 21:44:13 posle podne
+Evo momci server je otvoren i spremni smo za RPanje. Posjetite nas jer djelimo besplatni
+PREMIUM !
+178.33.216.96:7782
+Vidimo se !
+Naslov: Odg: BalkanNation: Contry RolePlay v1.0 BETA [OTVORENO !]
+Poruka od: BalkaNation Maj 04, 2014, 18:35:44 posle podne
+Evo reopen je napravljen pridruzite nam se u 20:00 na zurki :D
+Naslov: Odg: BalkanNation: Contry RolePlay v1.0 BETA [OTVORENO !]
+Poruka od: magarac Maj 04, 2014, 23:06:58 posle podne
+Da kazem svoje iskustvo o ovom serveru, danas sam se reggistrirao i sve je ljepo izgledalo
+dok nisam dosao u igru.... nisam znao da su sela inace nemam protiv ali bolje je u gradu jer
+je ovo premaleno.... onda... bugovi ? mozes voziti policijska auta, od postara auta. hot dog
+prodavaca... i od mafije... dialog kod ulaska u kuce,banke jako smeta.... i na kraju dobio
+bann zbog cheata koji nisam imao....
+ugl sretno trebat ce vam
+Naslov: Odg: BalkanNation: Contry RolePlay v1.0 BETA [OTVORENO !]
+Poruka od: WickeD. Maj 05, 2014, 13:44:18 posle podne
+Citat: magarac Maj 04, 2014, 23:06:58 posle podne
+Da kazem svoje iskustvo o ovom serveru, danas sam se reggistrirao i sve je ljepo izgledalo dok nisam dosao u igru....
+nisam znao da su sela inace nemam protiv ali bolje je u gradu jer je ovo premaleno.... onda... bugovi ? mozes voziti
+policijska auta, od postara auta. hot dog prodavaca... i od mafije... dialog kod ulaska u kuce,banke jako smeta.... i na
+kraju dobio bann zbog cheata koji nisam imao....
+ugl sretno trebat ce vam
+za ovo hot dog/postar/policiska vozila, server ne ide na samu rp igru tako da, ti koji si se
+navikao na rp nemoras svasta pricat, srecno vam .
+SMF 2.0.17 | SMF © 2011, Simple Machines
+SimplePortal 2.3.5 © 2008-2012, SimplePortal
+Odštampaj stranicu - BalkanNation: Contry RolePlay v1.0 BETA [OT... https://balkan-samp.com/forum/index.php?action=printpage;topic=86789.0
+27 od 27 21.6.2021. 18:41
